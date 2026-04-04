@@ -1,0 +1,75 @@
+{
+  "basics": {
+    "name": "Nikhil Borse",
+    "initials": "NB",
+    "title": "Computer Engineering Student | Aspiring AI & App Developer",
+    "summary": "I am a Computer Engineering student with a strong interest in Artificial Intelligence and Application Development. I enjoy exploring modern technologies and building practical solutions that enhance my problem-solving skills. Currently, I am developing my skills in the MERN stack (MongoDB, Express.js, React, Node.js) along with core web technologies like HTML, CSS, and JavaScript. I have also completed certifications in AI, which have strengthened my understanding of intelligent systems and their real-world applications. I have built projects like a Tic Tac Toe game, which helped me understand logic building, user interaction, and front-end development fundamentals. I am a quick learner, curious by nature, and enjoy collaborating with others to create impactful solutions. I am always open to learning new technologies and improving my technical and communication skills. I am currently looking for opportunities in AI and App Development where I can contribute, learn, and grow as a developer. Let's connect and build something amazing!",
+    "location": "Pimpri Chinchwad, Maharashtra, India",
+    "email": "njborse007@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/nikhilborse-29644232b"
+    }
+  },
+  "experience": [],
+  "achievements": [
+    {
+      "title": "MERN Stack Development",
+      "context": "Actively building skills in MongoDB, Express.js, React, Node.js",
+      "type": "skills"
+    },
+    {
+      "title": "AI Certifications Completed",
+      "context": "Completed multiple AI certifications strengthening understanding of intelligent systems",
+      "type": "learning"
+    },
+    {
+      "title": "Tic Tac Toe Game",
+      "context": "Built a project that demonstrates logic building, user interaction, and front-end fundamentals",
+      "type": "project"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Tic Tac Toe Game",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "bullets": [
+        "Helped understand logic building and user interaction",
+        "Demonstrated front-end development fundamentals"
+      ],
+      "links": {}
+    }
+  ],
+  "skills": {
+    "ai_ml": ["Artificial Intelligence (AI)", "Generative AI", "Microsoft Copilot"],
+    "languages": ["Python", "JavaScript", "HTML", "CSS"],
+    "frameworks": ["MongoDB", "Express.js", "React", "Node.js"],
+    "stack": ["MERN Stack"],
+    "strategy": ["Digital Strategy"],
+    "tools": ["Streamlining Work with Microsoft Copilot"]
+  },
+  "education": [
+    {
+      "institution": "Savitribai Phule Pune University",
+      "degree": "Bachelor of Engineering - BE",
+      "field": "Computer Engineering",
+      "dates": "January 2024 - August 2028"
+    }
+  ],
+  "certifications": [
+    "AI Fluency: Framework and Foundations",
+    "Python Essential Training",
+    "What Is Generative AI?",
+    "Generative AI: The Evolution of Thoughtful Online Search",
+    "Streamlining Your Work with Microsoft Copilot"
+  ],
+  "languages": [
+    { "language": "Japanese", "proficiency": "Elementary" }
+  ],
+  "awards": [],
+  "extra": [
+    "Quick learner, curious by nature",
+    "Enjoys collaborating with others to create impactful solutions",
+    "Open to learning new technologies and improving technical and communication skills",
+    "Currently looking for opportunities in AI and App Development"
+  ]
+}
