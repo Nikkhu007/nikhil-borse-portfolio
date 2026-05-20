@@ -1,0 +1,70 @@
+{
+  "basics": {
+    "name": "Nikhil Borse",
+    "initials": "NB",
+    "title": "AI Product Enthusiast | Prompt Engineering | Building Real-World AI Solutions & User-Centric Products | Exploring LLMs, Automation & Scalable Tech",
+    "shortTitle": "AI Product Enthusiast & Prompt Engineer",
+    "summary": "Computer Engineering Student | Aspiring AI Product Manager & Prompt Engineer. I am a Computer Engineering student with a strong interest in Artificial Intelligence, Prompt Engineering, and AI Product Development. I enjoy exploring modern technologies and building practical solutions that enhance problem-solving and user experience. Currently developing skills in Prompt Engineering — designing effective AI interactions and optimizing outputs from large language models. Also learning fundamentals of AI product thinking, focusing on how intelligent systems can solve real-world problems at scale. I have experience with the MERN stack (MongoDB, Express.js, React, Node.js) and core web technologies like HTML, CSS, and JavaScript, which help me understand the technical side of building and deploying applications. I have built projects like a Tic Tac Toe game and a financial awareness app, which helped me strengthen logic building, user interaction, and development fundamentals. I am a quick learner, curious by nature, and enjoy collaborating to create impactful, user-focused solutions. Currently looking for opportunities in AI Product Management and Prompt Engineering where I can contribute, learn, and grow. Let's connect and build something impactful!",
+    "location": "Pimpri Chinchwad, Maharashtra, India",
+    "email": "njborse007@gmail.com",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/nikhilborse-29644232b" },
+      { "label": "Portfolio", "url": "https://nikhil-borse-portfolio.vercel.app" }
+    ]
+  },
+  "experience": [],
+  "projects": [
+    {
+      "title": "Tic Tac Toe Game",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "bullets": [
+        "Built core game logic handling player turns, win detection, and draw conditions",
+        "Strengthened logic building, user interaction, and front-end development fundamentals"
+      ],
+      "links": []
+    },
+    {
+      "title": "Financial Awareness App",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "bullets": [
+        "Built to strengthen logic building, user interaction, and development fundamentals",
+        "Focused on user-centric design and practical problem solving"
+      ],
+      "links": []
+    }
+  ],
+  "skills": {
+    "ai_pm": ["Prompt Engineering", "AI Product Thinking", "LLMs", "Automation", "Scalable Tech", "Digital Strategy"],
+    "frontend": ["HTML", "CSS", "JavaScript", "React"],
+    "backend": ["Node.js", "Express.js", "MongoDB"],
+    "stack": ["MERN Stack"],
+    "languages_prog": ["Python"],
+    "tools": ["Microsoft Copilot", "Generative AI Tools"]
+  },
+  "education": [
+    {
+      "institution": "Savitribai Phule Pune University",
+      "degree": "Bachelor of Engineering - BE",
+      "field": "Computer Engineering",
+      "dates": "January 2024 – August 2028"
+    }
+  ],
+  "certifications": [
+    "AI Fluency: Framework and Foundations",
+    "Python Essential Training",
+    "What Is Generative AI?",
+    "Generative AI: The Evolution of Thoughtful Online Search",
+    "Streamlining Your Work with Microsoft Copilot"
+  ],
+  "spoken_languages": [
+    { "language": "Japanese", "proficiency": "Elementary" }
+  ],
+  "extra": [
+    "Quick learner, curious by nature",
+    "Enjoys collaborating to create impactful, user-focused solutions",
+    "Open to learning new technologies and improving technical and product thinking skills",
+    "Exploring LLMs, Automation & Scalable Tech",
+    "Understanding how to design effective AI interactions and optimize outputs from large language models",
+    "Focusing on how intelligent systems can solve real-world problems at scale"
+  ]
+}
