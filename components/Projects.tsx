@@ -3,35 +3,33 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Code2, ExternalLink, GitBranch } from "lucide-react";
+import resumeData from "@/resumeData.json";
 
-const projects = [
-  {
-    title: "Tic Tac Toe Game",
-    stack: ["HTML", "CSS", "JavaScript"],
-    bullets: [
-      "Developed core game logic handling player turns, win detection, and draw conditions",
-      "Built interactive UI with responsive design principles and user-friendly interactions",
-      "Strengthened understanding of front-end development fundamentals",
-      "Demonstrated logic building and user interaction patterns",
-    ],
-    tags: ["Front-End", "Game Logic", "DOM Manipulation"],
-    color: "#6366f1",
-    icon: "🎮",
-  },
-];
+type Project = {
+  title: string;
+  subtitle?: string;
+  icon?: string;
+  color?: string;
+  stack: string[];
+  tags?: string[];
+  bullets: string[];
+  links?: { repo?: string; live?: string };
+};
+
+const projects = resumeData.projects as unknown as Project[];
 
 const upcoming = [
   {
-    title: "AI-Powered App",
-    desc: "Exploring intelligent application development with generative AI APIs",
+    title: "Super Nikku",
+    desc: "2D platformer in Unity 6, in progress",
     color: "#2dd4bf",
-    icon: "🤖",
+    icon: "🎮",
   },
   {
-    title: "MERN Stack Project",
-    desc: "Full-stack web application using MongoDB, Express.js, React, and Node.js",
+    title: "MelodAI v2",
+    desc: "Smarter recommendations and a permanent hosted demo",
     color: "#818cf8",
-    icon: "⚡",
+    icon: "🎵",
   },
 ];
 
@@ -86,16 +84,16 @@ export default function Projects() {
               <div
                 className="absolute top-0 left-0 h-px w-full"
                 style={{
-                  background: `linear-gradient(90deg, ${project.color}, transparent)`,
+                  background: `linear-gradient(90deg, ${(project.color ?? "#6366f1")}, transparent)`,
                 }}
               />
 
               <div className="flex flex-col sm:flex-row sm:items-start gap-4">
                 <div
                   className="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl flex-shrink-0"
-                  style={{ background: `${project.color}15` }}
+                  style={{ background: `${(project.color ?? "#6366f1")}15` }}
                 >
-                  {project.icon}
+                  {project.icon ?? "📦"}
                 </div>
 
                 <div className="flex-1">
@@ -104,14 +102,14 @@ export default function Projects() {
                       {project.title}
                     </h3>
                     <div className="flex gap-1.5 flex-wrap">
-                      {project.tags.map((tag) => (
+                      {(project.tags ?? []).map((tag) => (
                         <span
                           key={tag}
                           className="chip text-[10px]"
                           style={{
-                            borderColor: `${project.color}30`,
-                            background: `${project.color}10`,
-                            color: project.color,
+                            borderColor: `${(project.color ?? "#6366f1")}30`,
+                            background: `${(project.color ?? "#6366f1")}10`,
+                            color: (project.color ?? "#6366f1"),
                           }}
                         >
                           {tag}
@@ -136,12 +134,37 @@ export default function Projects() {
                       <li key={b} className="flex items-start gap-2 text-gray-400 text-sm">
                         <span
                           className="mt-1.5 w-1 h-1 rounded-full flex-shrink-0"
-                          style={{ background: project.color }}
+                          style={{ background: (project.color ?? "#6366f1") }}
                         />
                         {b}
                       </li>
                     ))}
                   </ul>
+
+                  {(project.links?.repo || project.links?.live) && (
+                    <div className="flex items-center gap-4 mt-5">
+                      {project.links?.repo && (
+                        <a
+                          href={project.links.repo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs font-mono text-indigo-300 hover:text-indigo-200 transition-colors"
+                        >
+                          <GitBranch size={12} /> Source
+                        </a>
+                      )}
+                      {project.links?.live && (
+                        <a
+                          href={project.links.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs font-mono text-emerald-300 hover:text-emerald-200 transition-colors"
+                        >
+                          <ExternalLink size={12} /> Live
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
               </div>
             </motion.div>

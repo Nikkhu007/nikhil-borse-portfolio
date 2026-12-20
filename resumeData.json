@@ -2,50 +2,106 @@
   "basics": {
     "name": "Nikhil Borse",
     "initials": "NB",
-    "title": "Computer Engineering Student | Aspiring AI & App Developer",
-    "summary": "I am a Computer Engineering student with a strong interest in Artificial Intelligence and Application Development. I enjoy exploring modern technologies and building practical solutions that enhance my problem-solving skills. Currently, I am developing my skills in the MERN stack (MongoDB, Express.js, React, Node.js) along with core web technologies like HTML, CSS, and JavaScript. I have also completed certifications in AI, which have strengthened my understanding of intelligent systems and their real-world applications. I have built projects like a Tic Tac Toe game, which helped me understand logic building, user interaction, and front-end development fundamentals. I am a quick learner, curious by nature, and enjoy collaborating with others to create impactful solutions. I am always open to learning new technologies and improving my technical and communication skills. I am currently looking for opportunities in AI and App Development where I can contribute, learn, and grow as a developer. Let's connect and build something amazing!",
-    "location": "Pimpri Chinchwad, Maharashtra, India",
+    "title": "Computer Engineering Student | Full-Stack & AI App Developer",
+    "summary": "Computer Engineering student at PCCOER (SPPU), Pune, building full-stack and AI applications end to end. I work mostly in React and Next.js on the front end, Node/Express and Python FastAPI on the back end, with MongoDB for data, and I have shipped Android apps in React Native and Kotlin. Recent work: MelodAI, a music streaming app with a Python recommendation service, SoundSnap, a browser music recogniser, and Chess Master, a chess app with Stockfish analysis and game review. I am looking for SDE and AI internship opportunities where I can build and ship real software.",
+    "location": "Pune, Maharashtra, India",
     "email": "njborse007@gmail.com",
     "links": {
-      "linkedin": "https://www.linkedin.com/in/nikhilborse-29644232b"
+      "github": "https://github.com/Nikkhu007",
+      "linkedin": "https://www.linkedin.com/in/nikhilborse-29644232b",
+      "portfolio": "https://nikhil-borse-portfolio.vercel.app"
     }
   },
   "experience": [],
   "achievements": [
     {
-      "title": "MERN Stack Development",
-      "context": "Actively building skills in MongoDB, Express.js, React, Node.js",
-      "type": "skills"
-    },
-    {
-      "title": "AI Certifications Completed",
-      "context": "Completed multiple AI certifications strengthening understanding of intelligent systems",
-      "type": "learning"
-    },
-    {
-      "title": "Tic Tac Toe Game",
-      "context": "Built a project that demonstrates logic building, user interaction, and front-end fundamentals",
+      "title": "MelodAI — 3-service AI music platform",
+      "context": "React frontend, Express API and a separate Python FastAPI recommendation service",
       "type": "project"
+    },
+    {
+      "title": "SoundSnap — browser music recognition",
+      "context": "Captured raw PCM in the browser and encoded WAV by hand to feed the recognition API",
+      "type": "project"
+    },
+    {
+      "title": "Chess Master — Stockfish analysis and game review",
+      "context": "Parsed Stockfish UCI output into an eval bar, engine lines and per-move classification",
+      "type": "project"
+    },
+    {
+      "title": "Google Cloud skill badges",
+      "context": "Completed Google Cloud learning campaign badges",
+      "type": "learning"
     }
   ],
   "projects": [
     {
-      "title": "Tic Tac Toe Game",
-      "stack": ["HTML", "CSS", "JavaScript"],
+      "title": "MelodAI",
+      "subtitle": "AI-powered music streaming platform",
+      "icon": "🎵",
+      "color": "#8b5cf6",
+      "stack": ["React (Vite)", "Node.js / Express", "Python FastAPI", "MongoDB"],
+      "tags": ["Full-Stack", "AI", "MERN"],
       "bullets": [
-        "Helped understand logic building and user interaction",
-        "Demonstrated front-end development fundamentals"
+        "Three services: React frontend, Express REST API and an isolated Python AI microservice",
+        "Hybrid recommender built with scikit-learn: TF-IDF content vectors blended with SVD collaborative filtering and recency boosts",
+        "YouTube-backed playback, playlists, lyrics and mood-based discovery"
       ],
-      "links": {}
+      "links": { "repo": "https://github.com/Nikkhu007/MelodAI" }
+    },
+    {
+      "title": "SoundSnap",
+      "subtitle": "Shazam-style music recognition in the browser",
+      "icon": "🎙️",
+      "color": "#22c55e",
+      "stack": ["React", "Node.js / Express", "MongoDB", "ACRCloud"],
+      "tags": ["Audio", "MERN"],
+      "bullets": [
+        "Captured raw PCM through the Web Audio API and encoded a 16-bit WAV in the browser, because MediaRecorder's WebM output fails against the recognition API",
+        "Signed every ACRCloud request with HMAC-SHA1 on the server",
+        "JWT and Google sign-in with per-user recognition history, plus album art and lyrics lookups"
+      ],
+      "links": { "repo": "https://github.com/Nikkhu007/soundsnap" }
+    },
+    {
+      "title": "Chess Master",
+      "subtitle": "Chess app with Stockfish analysis and game review",
+      "icon": "♟️",
+      "color": "#6366f1",
+      "stack": ["React", "Vite", "Stockfish (WASM)", "Zustand"],
+      "tags": ["Algorithms", "Game"],
+      "bullets": [
+        "Stockfish runs in a Web Worker; its UCI output is parsed into an eval bar, three engine lines and best-move hints",
+        "Game review classifies every move from brilliant to blunder and plots an eval graph you can click to jump to a move",
+        "Legal move handling through chess.js, opening detection, PGN import and export, installable PWA"
+      ],
+      "links": { "repo": "https://github.com/Nikkhu007/chess-master" }
+    },
+    {
+      "title": "Anime Tracker",
+      "subtitle": "Full-stack watchlist with JWT auth",
+      "icon": "📺",
+      "color": "#f59e0b",
+      "stack": ["MongoDB", "Express", "React", "Node.js", "JWT"],
+      "tags": ["MERN", "Deployed"],
+      "bullets": [
+        "Per-user watchlists with JWT authentication and protected routes",
+        "Jikan API integration for anime search, details and episode data",
+        "Deployed across Vercel, Render and MongoDB Atlas"
+      ],
+      "links": {
+        "repo": "https://github.com/Nikkhu007/anime-tracker",
+        "live": "https://anime-tracker-omega.vercel.app"
+      }
     }
   ],
   "skills": {
-    "ai_ml": ["Artificial Intelligence (AI)", "Generative AI", "Microsoft Copilot"],
-    "languages": ["Python", "JavaScript", "HTML", "CSS"],
-    "frameworks": ["MongoDB", "Express.js", "React", "Node.js"],
-    "stack": ["MERN Stack"],
-    "strategy": ["Digital Strategy"],
-    "tools": ["Streamlining Work with Microsoft Copilot"]
+    "languages": ["JavaScript", "TypeScript", "Python", "Kotlin", "Java", "SQL"],
+    "frontend": ["React", "Next.js", "Vite", "Tailwind CSS", "React Native (Expo)"],
+    "backend": ["Node.js", "Express", "FastAPI", "MongoDB", "Mongoose", "REST APIs"],
+    "ai_ml": ["scikit-learn", "TF-IDF & SVD recommenders", "Claude API integration", "Prompt engineering"],
+    "tools": ["Git & GitHub", "Docker", "Vercel", "Render", "Postman", "Android Studio", "Linux"]
   },
   "education": [
     {
@@ -56,20 +112,20 @@
     }
   ],
   "certifications": [
+    "Google Cloud skill badges (learning campaign)",
+    "Python 3.4.3 Training — IIT Bombay EduPyramids / SWAYAM Plus (80%)",
     "AI Fluency: Framework and Foundations",
-    "Python Essential Training",
     "What Is Generative AI?",
-    "Generative AI: The Evolution of Thoughtful Online Search",
-    "Streamlining Your Work with Microsoft Copilot"
+    "Generative AI: The Evolution of Thoughtful Online Search"
   ],
   "languages": [
-    { "language": "Japanese", "proficiency": "Elementary" }
+    { "language": "English", "proficiency": "Professional" },
+    { "language": "Marathi", "proficiency": "Native" },
+    { "language": "Hindi", "proficiency": "Fluent" }
   ],
   "awards": [],
   "extra": [
-    "Quick learner, curious by nature",
-    "Enjoys collaborating with others to create impactful solutions",
-    "Open to learning new technologies and improving technical and communication skills",
-    "Currently looking for opportunities in AI and App Development"
+    "Open to SDE and AI internship opportunities",
+    "Builds and ships complete projects end to end, from UI to deployment"
   ]
 }
